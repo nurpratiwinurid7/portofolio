@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Nur Pratiwi Nurid</title>
+  <meta name="description" content="Portfolio Front-End [Nama Kamu]" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#">Nur Pratiwi Nurid</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="menu" id="menu">
+        <a href="#about">Tentang</a>
+        <a href="#projects">Projek</a>
+        <!-- <a href="#contact">Kontak</a> -->
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Halo, saya <span class="accent"> Nur Pratiwi Nurid </span></h1>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Lihat Projek</a>
+        <a class="btn" href="#contact">Hubungi Saya</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>Tentang Saya</h2>
+      <p>
+        Saya lulusan Teknik Informatika dari Universitas Islam Negeri Sultan Syarif Kasim pada tahun 2022
+      </p>
+      <ul class="pill-list">
+        <li>HTML Semantik</li>
+        <li>CSS Flexbox & Grid</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Git & GitHub</li>
+        <li>Responsive Design</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projek Terbaru</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Landing Page Produk</h3>
+          <p>Clone sederhana landing page modern yang responsive.</p>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer">Demo</a>
+          <a class="btn small outline" href="#" target="_blank" rel="noreferrer">Kode Sumber</a>
+        </article>
+        <article class="card">
+          <h3>To‑Do List App</h3>
+          <p>Aplikasi CRUD sederhana dengan localStorage.</p>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer">Demo</a>
+          <a class="btn small outline" href="#" target="_blank" rel="noreferrer">Kode Sumber</a>
+        </article>
+        <article class="card">
+          <h3>Weather App</h3>
+          <p>Ambil data cuaca dari API dan tampilkan secara dinamis.</p>
+          <a class="btn small" href="#" target="_blank" rel="noreferrer">Demo</a>
+          <a class="btn small outline" href="#" target="_blank" rel="noreferrer">Kode Sumber</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- <section id="contact" class="section container">
+      <h2>Kontak</h2>
+      <form id="contact-form">
+        <label>Nama
+          <input type="text" name="name" placeholder="Nama lengkap" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" placeholder="email@contoh.com" required />
+        </label>
+        <label>Pesan
+          <textarea name="message" rows="5" placeholder="Tulis pesan..." required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Kirim</button>
+        <p id="form-status" class="status" role="status" aria-live="polite"></p>
+      </form>
+    </section> -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nur Pratiwi Nurid.</p>
+      <!-- <div class="social">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Email">Email</a>
+      </div> -->
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
